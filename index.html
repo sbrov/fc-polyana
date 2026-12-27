@@ -143,13 +143,14 @@ dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dial
 <section class="view" id="v-chat">
 <style>
 .mon{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.mon a{min-height:44px;padding:0 15px;display:inline-flex;align-items:center;background:#0667ad;color:#fff;text-decoration:none;font-weight:600;font-size:16px}.mon a:hover{background:var(--deep)}.mon a[aria-current]{background:#fff!important;color:var(--deep)!important}
+.years a{font-size:20px;padding:0 26px}.mon[hidden]{display:none}
 .month{max-width:820px;margin:auto}.js .month{display:none}.js .month.on{display:block}
 .day{text-align:center;font-weight:700;margin:34px 0 14px}.msg{white-space:pre-wrap;overflow-wrap:anywhere;width:fit-content;max-width:86%;padding:11px 16px;margin:0 0 10px;background:#fff;border-radius:4px 18px 18px 18px;line-height:1.5}.msg.r{margin-left:auto;background:var(--deep);color:#fff;border-radius:18px 4px 18px 18px}.msg.r a{color:#fff}.msg ul{margin:6px 0 0;padding-left:22px;white-space:normal}
 .month .pic{margin:0 auto 12px;width:min(300px,80%)}.month .pic figcaption{text-align:center}.month .cut{text-align:center;color:var(--mut);margin:18px auto}
 .memory .msg,.memory .msg.r{background:#fff;color:var(--ink);margin-inline:auto;width:auto;max-width:640px;border-radius:0;border-top:3px solid var(--ink)}
 .pn{display:flex;justify-content:space-between;gap:12px;margin-top:36px;flex-wrap:wrap}
 </style>
-<div class="band blue"><div class="in"><h1>Диалоги из чата ФК «Поляна»</h1><p>Живая речь команды, без правок. Выберите месяц.</p><div class="mon" id="mon"><a href="#chat-02">Февраль</a><a href="#chat-03">Март</a><a href="#chat-04">Апрель</a><a href="#chat-05">Май</a><a href="#chat-06">Июнь</a><a href="#chat-07">Июль</a><a href="#chat-08">Август</a><a href="#chat-09">Сентябрь</a><a href="#chat-10">Октябрь</a><a href="#chat-11">Ноябрь</a><a href="#chat-12">Декабрь</a><a href="#chat-2027">2027 год</a></div></div></div>
+<div class="band blue"><div class="in"><h1>Диалоги из чата ФК «Поляна»</h1><p>Живая речь команды, без правок. Выберите год и месяц.</p><div class="mon years" id="years"><a href="#chat-2026">2026 г.</a><a href="#chat-2027">2027 г.</a></div><div class="mon" id="mon"><a href="#chat-02">Февраль</a><a href="#chat-03">Март</a><a href="#chat-04">Апрель</a><a href="#chat-05">Май</a><a href="#chat-06">Июнь</a><a href="#chat-07">Июль</a><a href="#chat-08">Август</a><a href="#chat-09">Сентябрь</a><a href="#chat-10">Октябрь</a><a href="#chat-11">Ноябрь</a><a href="#chat-12">Декабрь</a></div></div></div>
 <div class="band pale"><article class="month" id="chat-02"><h2>Февраль 2026</h2><div class="msg">Вон с таких гарюх мы и не вылезали в детстве:<ul><li>«Оставь мяч поиграть - я занесу»</li><li>«Вынеси попить, а то мама загонит»</li><li>«Вратарь мотала»</li></ul></div>
 <div class="msg r">Анекдот есть на эту тему:<ul><li>а Петя дома?</li><li>Петя умер,</li><li>а скиньте мячик?»</li></ul></div>
 <div class="pn"><span></span><a class="btn" href="#chat-03"><span>Март</span></a></div></article>
@@ -378,7 +379,7 @@ const months=$$('.month').map(m=>m.id);
 let first=true,cur='';
 const go=()=>{const h=location.hash.slice(1)||'home';let v=h,el=null;
  if(h.startsWith('chat'))v='chat';else if(!$('#v-'+CSS.escape(h))){el=document.getElementById(h);v=el&&el.closest('.view')?el.closest('.view').id.slice(2):'home'}
- if(v==='chat'){const m=months.includes(h)?h:'chat-12';$$('.month').forEach(x=>x.classList.toggle('on',x.id===m));$$('#mon a').forEach(a=>a.hash==='#'+m?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
+ if(v==='chat'){const m=months.includes(h)?h:months[0],y27=m==='chat-2027';$('#mon').hidden=y27;$$('#years a').forEach(a=>a.hash===(y27?'#chat-2027':'#chat-2026')?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$$('.month').forEach(x=>x.classList.toggle('on',x.id===m));$$('#mon a').forEach(a=>a.hash==='#'+m?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
  $$('nav a').forEach(a=>{if(a.hash==='#'+v){a.setAttribute('aria-current','page');a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-40}else a.removeAttribute('aria-current')});
  if(el)el.scrollIntoView();else if(!first)scrollTo(0,0);
