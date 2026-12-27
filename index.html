@@ -45,13 +45,15 @@ nav a{flex:none;color:#fff;text-decoration:none;font-size:22px;padding:12px 13px
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 52%,#ffffff1f 52% 63%,transparent 63% 67%,#ffffff17 67% 71%,transparent 71%)}
 .hero .in{position:relative;z-index:1;padding:clamp(30px,4.500vw,60px) max(5vw,16px) 0;max-width:1300px}
 .hero h1{font-size:clamp(66px,12vw,132px);font-weight:900;line-height:.86;margin-bottom:14px}.hero p{font-size:19px;max-width:44ch;font-weight:500}
+.hero h1,.hero p{text-shadow:0 1px 8px #04396e}
 .hero .go{display:flex;gap:14px 20px;flex-wrap:wrap;padding-left:5px}
-#scene{overflow:visible;display:block;width:100%;height:clamp(320px,31vw,440px);margin-top:-6px;position:relative}
+#scene{overflow:visible;display:block;width:100%;height:clamp(320px,31vw,470px);margin-top:-6px;position:relative}
+@media(max-width:700px){#scene{height:70vw}}@media(min-width:2000px){#scene{height:25vw}}
 .leg{transform-origin:0 -118px;animation:kick 5s infinite}.body{animation:lean 5s infinite;transform-origin:0 -118px}
 .bx{animation:bx 5s infinite linear}.by{animation:by 5s infinite}.bs{animation:spin 5s infinite linear}.net{transform-origin:770px 350px;animation:net 5s infinite}
 @keyframes kick{0%,100%{transform:rotate(30deg)}12%{transform:rotate(78deg)}18%{transform:rotate(0)}24%{transform:rotate(-34deg)}40%{transform:rotate(20deg)}}
 @keyframes lean{0%,40%,100%{transform:rotate(4deg)}12%{transform:rotate(9deg)}22%{transform:rotate(-7deg)}}
-@keyframes bx{0%,17%{transform:none;opacity:1}38%{transform:translateX(385px)}44%{transform:translateX(372px)}60%,86%{transform:translateX(352px);opacity:1}90%{transform:translateX(352px);opacity:0}91%{transform:none;opacity:0}96%{opacity:1}}
+@keyframes bx{0%,17%{transform:none;opacity:1}38%{transform:translateX(477px)}44%{transform:translateX(464px)}60%,86%{transform:translateX(444px);opacity:1}90%{transform:translateX(444px);opacity:0}91%{transform:none;opacity:0}96%{opacity:1}}
 @keyframes by{0%,17%{transform:none;animation-timing-function:cubic-bezier(.2,.6,.5,1)}30%{transform:translateY(-190px);animation-timing-function:cubic-bezier(.5,0,.8,.5)}38%{transform:translateY(-140px);animation-timing-function:cubic-bezier(.5,0,.9,.6)}48%{transform:none}53%{transform:translateY(-24px)}58%,100%{transform:none}}
 @keyframes spin{0%,17%{transform:none}60%,100%{transform:rotate(900deg)}}
 @keyframes net{0%,37%{transform:none}40%{transform:scaleX(1.06)}44%{transform:scaleX(.98)}48%,100%{transform:none}}
@@ -66,12 +68,12 @@ nav a{flex:none;color:#fff;text-decoration:none;font-size:22px;padding:12px 13px
 <g fill="#f3d56a"><path d="M300 160q30 34 18 58h-36q-12-24 18-58zM278 198q15 18 9 32h-18q-6-14 9-32zM322 198q15 18 9 32h-18q-6-14 9-32z"/></g><path d="M284 218h32v22h-32z" fill="#8accf2"/>
 <g fill="#2f7f9d"><path d="M-10 372V312q26-34 52-6 20-40 56-8 30-26 52 8 36-22 60 12 40-30 76 4 40-24 70 8 40-30 80 0 44-26 80 4 40-28 80-2 44-24 76 4 36-32 74-2 40-26 78 0 36-34 74-4 40-28 78 2 38-34 80-2 40-26 78 2 30-26 60 0v60z"/></g>
 <path d="M-10 376V340q40-20 70 0 50-22 90 4 60-26 110 0 50-20 100 0 60-22 110 2 50-24 100-2 60-20 110 0 50-24 110 2 50-24 100-2 60-20 110 0 60-24 110 0 60-20 110 2v36z" fill="#17705a"/>
-<g fill="none" stroke="#e9f6ff" stroke-width="6"><path d="M560 360V150M1150 360V130"/></g><g fill="#fff"><path d="M526 118h68v34h-68zM1116 98h68v34h-68z"/></g><g fill="#fff" opacity=".18"><path d="M526 152 380 372H740L594 152zM1116 132 1000 372H1300L1184 132z"/></g>
+<g fill="none" stroke="#e9f6ff" stroke-width="6"><path d="M660 360V150M1150 360V130"/></g><g fill="#fff"><path d="M626 118h68v34h-68zM1116 98h68v34h-68z"/></g><g fill="#fff" opacity=".18"><path d="M626 152 480 372H840L694 152zM1116 132 1000 372H1300L1184 132z"/></g>
 <path fill="#2ba04f" d="M0 366H1200V520H0z"/><g fill="#239046"><path d="M100 366H230L120 520H-70zM360 366H490L450 520H290zM620 366H750L790 520H620zM880 366H1010L1130 520H950z"/></g>
 <g fill="none" stroke="#fff" stroke-width="5" opacity=".9"><path d="M0 368H828.75M815 390H680L611.25 500H746.25"/></g>
 <path d="M765 470L885 470 915 414 800 414Z" fill="#0b4d2a" opacity=".35"/><path d="M828.75 368L733.75 520" stroke="#fff" stroke-width="5" fill="none"/><path d="M870 285L900 229 915 414 885 470Z" fill="#0a2a5e" opacity=".22"/><path d="M800 414L800 199" stroke="#dfeaf5" stroke-width="8" stroke-linecap="round" fill="none"/><g class="net" stroke="#fff" fill="none"><path d="M870 285L885 470M875 276L890 461M880 266L895 451M885 257L900 442M890 248L905 433M895 238L910 423M900 229L915 414M870 285L900 229M872 306L902 250M873 326L903 270M875 347L905 291M877 367L907 311M878 388L908 332M880 408L910 352M882 429L912 373M883 449L913 393M885 470L915 414" stroke-width="1.6" opacity=".8"/><path d="M800 199L800 414M820 205L823 414M840 211L846 414M860 217L869 414M880 223L892 414M900 229L915 414M800 199L900 229M800 226L902 252M800 253L904 275M800 280L906 298M800 306L908 322M800 333L909 345M800 360L911 368M800 387L913 391M800 414L915 414M765 255L870 285M774 241L878 271M782 227L885 257M791 213L892 243M800 199L900 229M765 255L800 199M786 261L820 205M807 267L840 211M828 273L860 217M849 279L880 223M870 285L900 229" stroke-width="1.2" opacity=".5"/><path d="M765 255L870 285 885 470 765 470M800 199L900 229 915 414 800 414M870 285L900 229M885 470L915 414" stroke-width="3"/></g>
-<ellipse cx="402" cy="452" rx="72" ry="9" fill="#0b4d2a" opacity=".45"/>
-<g transform="translate(400 448)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<ellipse cx="328" cy="452" rx="58" ry="8" fill="#0b4d2a" opacity=".45"/>
+<g transform="translate(326 448) scale(.8)" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <g class="body"><path d="M-18-198-54-172-86-190" stroke="#d99a72" stroke-width="13"/><path d="M-16-200-42-180" stroke="#dfeaf5" stroke-width="20"/></g>
 <path d="M-6-116 2-62-8-14" stroke="#c98a63" stroke-width="19"/><path d="M1-52-8-14" stroke="#0a84d8" stroke-width="19"/><path d="M-10-6H12" stroke="#cf1f2e" stroke-width="13"/>
 <g class="leg"><path d="M4-116 34-70 60-30" stroke="#e0a27b" stroke-width="20"/><path d="M40-60 60-30" stroke="#0a84d8" stroke-width="20"/><path d="M60-20 80-28" stroke="#cf1f2e" stroke-width="14"/><path d="M4-122 26-84" stroke="#0a2a5e" stroke-width="35"/></g>
@@ -79,7 +81,7 @@ nav a{flex:none;color:#fff;text-decoration:none;font-size:22px;padding:12px 13px
 <g class="body"><path d="M5-222 4-204" stroke="#d99a72" stroke-width="15"/><path d="M-24-206Q4-216 28-206L22-116H-20z" fill="#fff" stroke="#fff" stroke-width="6"/><path d="M-26-184 24-146V-124L-24-162z" fill="#0a84d8"/>
 <path d="M24-200 54-172" stroke="#fff" stroke-width="21"/><path d="M52-172 82-186" stroke="#e0a27b" stroke-width="13"/>
 <ellipse cx="9" cy="-238" rx="17" ry="21" fill="#e0a27b"/><path d="M-5-228Q-2-212 13-215 25-216 26-230 16-224 8-227z" fill="#3a2417"/><path d="M-10-234Q-14-264 10-264 30-263 27-247 12-251 3-247 1-238-3-232z" fill="#3a2417"/><circle cx="19" cy="-240" r="2" fill="#0c1d3a"/></g></g>
-<g transform="translate(492 430)"><g class="bx"><g class="by"><g class="bs"><use href="#ball" transform="scale(.85)"/></g></g></g></g>
+<g transform="translate(400 430)"><g class="bx"><g class="by"><g class="bs"><use href="#ball" transform="scale(.85)"/></g></g></g></g>
 <path d="M765 255L765 470M791 262L795 470M818 270L825 470M844 278L855 470M870 285L885 470M765 255L870 285M765 291L872 316M765 327L875 347M765 362L878 378M765 398L880 408M765 434L882 439M765 470L885 470" stroke="#fff" stroke-width="1.2" opacity=".45" fill="none"/><path d="M765 470L765 255 800 199" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg></div>
 <div class="band"><div class="in"><h2>Футбол, который объединяет два города</h2><div class="two"><div><p>Клуб создан из игроков — жителей Пушкина, Павловска и других близлежащих населённых пунктов. «Поляна» остаётся любительским клубом: без юридического лица и без бюджета.</p><p>Стадионы безвозмездно предоставляет администрация района. Десятки людей благодаря этому ведут активный образ жизни и подают пример жителям Пушкинского района и всего Санкт-Петербурга.</p></div><div><p>Свою родословную «Поляна» ведёт от двух заводских команд: футбольного клуба авиационного завода в Пушкине и «Динамо» из Павловска.</p><p>Среди создателей клуба — братья Капровы, Сергей Дмитриевич и Дмитрий Дмитриевич.</p><a class="btn" href="#kaprov"><span>О братьях Капровых</span></a></div></div></div></div>
