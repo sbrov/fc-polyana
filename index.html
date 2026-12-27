@@ -161,7 +161,7 @@ dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dial
 .years a{font-size:20px;padding:0 26px}.mon[hidden]{display:none}
 .month{max-width:820px;margin:auto}.js .month{display:none}.js .month.on{display:block}
 .day{text-align:center;font-weight:700;margin:34px 0 14px}.msg{white-space:pre-wrap;overflow-wrap:anywhere;width:fit-content;max-width:86%;padding:11px 16px;margin:0 0 10px;background:#fff;border-radius:4px 18px 18px 18px;line-height:1.5}.msg.r{margin-left:auto;background:var(--deep);color:#fff;border-radius:18px 4px 18px 18px}.msg.r a{color:#fff}.msg ul{margin:6px 0 0;padding-left:22px;white-space:normal}
-.month .pic{margin:0 auto 12px;width:min(300px,80%)}.month .pic figcaption{text-align:center}.month .cut{text-align:center;color:var(--mut);margin:18px auto}
+.month .pic{margin:0 auto 12px;width:min(300px,80%)}.month .pic figcaption{text-align:center}.month .vid{width:min(420px,100%)}.vid video{display:block;width:100%;height:auto;background:#000}.month .cut{text-align:center;color:var(--mut);margin:18px auto}
 .memory .msg,.memory .msg.r{background:#fff;color:var(--ink);margin-inline:auto;width:auto;max-width:640px;border-radius:0;border-top:3px solid var(--ink)}
 .pn{display:flex;justify-content:space-between;gap:12px;margin-top:36px;flex-wrap:wrap}
 </style>
@@ -351,6 +351,10 @@ dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dial
 <div class="msg">Надо будет обсудить!</div>
 <div class="msg r">Готовлю резюме!</div>
 <div class="msg">Пиво готовь!</div>
+<figure class="pic vid"><video controls playsinline preload="none" width="540" height="540" poster="video/2026-12-20.jpg" src="video/2026-12-20.mp4" aria-label="Видео 20 декабря: игроки уползают с поля из-за пчёл"></video><figcaption>Видео 20 декабря</figcaption></figure>
+<div class="msg r">В Колино время люди так после третьего тайма уползали.</div>
+<div class="msg">в футболе их 2 или 4.</div>
+<div class="msg r">Да, мои юные друзья, третий тайм для вас темный лес.</div>
 <p class="day">24 декабря</p><div class="msg">Подскажите, пожалуйста, у нас фотосессия будет в субботу или воскресенье?)</div>
 <div class="msg r">В субботу будет пивная фотосессия, а в воскресенье интимная !</div>
 <div class="msg">Фотосессия в субботу.</div>
@@ -425,7 +429,7 @@ for(const b of $$('.alb')){const l=PHOTOS.filter(p=>p.a===b.dataset.a);
 $('#shut').onclick=()=>$('#big').close();$('#big').onclick=e=>{if(e.target.id==='big')e.target.close()};
 const months=$$('.month').map(m=>m.id);
 let first=true,cur='';
-const go=()=>{const h=location.hash.slice(1)||'home';let v=h,el=null;
+const go=()=>{$$('video').forEach(x=>x.pause());const h=location.hash.slice(1)||'home';let v=h,el=null;
  if(h.startsWith('chat'))v='chat';else if(!$('#v-'+CSS.escape(h))){el=document.getElementById(h);v=el&&el.closest('.view')?el.closest('.view').id.slice(2):'home'}
  if(v==='chat'){const m=months.includes(h)?h:months[0],y27=m==='chat-2027';$('#mon').hidden=y27;$$('#years a').forEach(a=>a.hash===(y27?'#chat-2027':'#chat-2026')?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));$$('.month').forEach(x=>x.classList.toggle('on',x.id===m));$$('#mon a').forEach(a=>a.hash==='#'+m?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
  $$('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));
