@@ -150,15 +150,15 @@ dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dial
 <div class="band"><div class="in"><h2>2027 год</h2><div class="alb team" data-a="team-2027" data-t="Общие фото 2027 года будут здесь"></div></div></div>
 </section>
 <section class="view" id="v-photo-history">
-<div class="band blue"><div class="in"><h1>Фотоистория</h1><p>Снимки разных лет: от архивных до самых свежих.</p><div class="sub"><a href="#photos-1990">1990</a><a href="#photos-1997">1997</a><a href="#photos-2005">2005</a><a href="#photos-2008">2008</a><a href="#photos-2010">2010</a><a href="#photos-2020">2020</a><a href="#photos-2026">2026</a><a href="#photos-archive">Без даты</a><a href="#photos-2027">2027</a></div></div></div>
+<div class="band blue"><div class="in"><h1>Фотоистория</h1><p>Снимки разных лет: от архивных до самых свежих.</p><div class="sub"><a href="#photos-1990">1990</a><a href="#photos-1997">1997</a><a href="#photos-2005">2005</a><a href="#photos-2008">2008</a><a href="#photos-2010">2010</a><a href="#photos-archive">Без даты</a><a href="#photos-2020">2020</a><a href="#photos-2026">2026</a><a href="#photos-2027">2027</a></div></div></div>
 <div class="band" id="photos-1990"><div class="in"><h2>1990 год</h2><div class="alb hist" data-a="1990"></div></div></div>
 <div class="band pale" id="photos-1997"><div class="in"><h2>1997 год</h2><div class="alb hist" data-a="1997"></div></div></div>
 <div class="band" id="photos-2005"><div class="in"><h2>2005 год</h2><div class="alb hist" data-a="2005"></div></div></div>
 <div class="band pale" id="photos-2008"><div class="in"><h2>2008 год</h2><div class="alb hist" data-a="2008"></div></div></div>
 <div class="band" id="photos-2010"><div class="in"><h2>2010 год</h2><div class="alb hist" data-a="2010"></div></div></div>
-<div class="band pale" id="photos-2020"><div class="in"><h2>2020 год</h2><div class="alb hist" data-a="2020"></div></div></div>
-<div class="band" id="photos-2026"><div class="in"><h2>2026 год</h2><div class="alb hist" data-a="2026"></div></div></div>
 <div class="band pale" id="photos-archive"><div class="in"><h2>Без даты</h2><div class="alb hist" data-a="archive"></div></div></div>
+<div class="band" id="photos-2020"><div class="in"><h2>2020 год</h2><div class="alb hist" data-a="2020"></div></div></div>
+<div class="band pale" id="photos-2026"><div class="in"><h2>2026 год</h2><div class="alb hist" data-a="2026"></div></div></div>
 <div class="band" id="photos-2027"><div class="in"><h2>2027 год</h2><div class="alb hist" data-a="2027" data-t="Фото 2027 года будут здесь"></div></div></div>
 </section>
 
@@ -441,6 +441,13 @@ const PHOTOS=[
  {a:'2026',src:'img/2026-12-26-2.jpg',cap:'26 декабря 2026 года'},
  {a:'2026',src:'img/2026-12-26-3.jpg',cap:'26 декабря 2026 года'},
  {a:'archive',src:'img/zolotaya-osen.jpg',cap:'Газетная вырезка о турнире «Золотая осень» в Пушкине'},
+ {a:'archive',src:'img/archive-1.jpg',cap:'В раздевалке'},
+ {a:'archive',src:'img/archive-2.jpg',cap:'После тренировки'},
+ {a:'archive',src:'img/archive-3.jpg',cap:'С кубком у трибуны'},
+ {a:'archive',src:'img/archive-4.jpg',cap:'На трибуне перед игрой'},
+ {a:'archive',src:'img/archive-5.jpg',cap:'Пятеро на поле'},
+ {a:'archive',src:'img/archive-6.jpg',cap:'Пикник под деревом'},
+ {a:'archive',src:'img/archive-7.jpg',cap:'Под липой после игры'},
 ];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const pitch='<svg viewBox="0 0 160 70" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#fff" stroke-width=".7" aria-hidden="true"><path d="M4 4H156V66H4zM80 4V66M4 18H26V52H4M156 18H134V52H156"/><circle cx="80" cy="35" r="13"/></svg>';
