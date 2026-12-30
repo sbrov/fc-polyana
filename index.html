@@ -134,15 +134,18 @@ nav a{flex:none;color:#fff;text-decoration:none;font-size:22px;padding:12px 13px
 dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dialog img{max-height:80vh;margin:auto}dialog p{padding:12px 16px;margin:0}dialog button{position:absolute;right:8px;top:8px;min-width:48px;min-height:48px;border:0;background:var(--red);color:#fff;font-size:26px;cursor:pointer}dialog::backdrop{background:#061c42d9}
 </style>
 <div class="band blue"><div class="in"><h1>Общие фото</h1><p>Командные снимки «Поляны» по годам.</p></div></div>
-<div class="band"><div class="in"><h2>2018 год</h2><div class="alb team" data-a="team-2018" data-t="Общие фото 2018 года будут здесь"></div></div></div>
-<div class="band pale"><div class="in"><h2>2019 год</h2><div class="alb team" data-a="team-2019" data-t="Общие фото 2019 года будут здесь"></div></div></div>
-<div class="band"><div class="in"><h2>2020 год</h2><div class="alb team" data-a="team-2020" data-t="Общие фото 2020 года будут здесь"></div></div></div>
-<div class="band pale"><div class="in"><h2>2022 год</h2><div class="alb team" data-a="team-2022" data-t="Общие фото 2022 года будут здесь"></div></div></div>
-<div class="band"><div class="in"><h2>2023 год</h2><div class="alb team" data-a="team-2023" data-t="Общие фото 2023 года будут здесь"></div></div></div>
-<div class="band pale"><div class="in"><h2>2024 год</h2><div class="alb team" data-a="team-2024" data-t="Общие фото 2024 года будут здесь"></div></div></div>
-<div class="band"><div class="in"><h2>2025 год</h2><div class="alb team" data-a="team-2025" data-t="Общие фото 2025 года будут здесь"></div></div></div>
-<div class="band pale"><div class="in"><h2>2026 год</h2><div class="alb team" data-a="team-2026" data-t="Общие фото 2026 года будут здесь"></div></div></div>
-<div class="band"><div class="in"><h2>2027 год</h2><div class="alb team" data-a="team-2027" data-t="Общие фото 2027 года будут здесь"></div></div></div>
+<div class="band"><div class="in"><h2>2010 год</h2><div class="alb team" data-a="team-2010" data-t="Общие фото 2010 года будут здесь"></div></div></div>
+<div class="band pale"><div class="in"><h2>2013 год</h2><div class="alb team" data-a="team-2013" data-t="Общие фото 2013 года будут здесь"></div></div></div>
+<div class="band"><div class="in"><h2>2015 год</h2><div class="alb team" data-a="team-2015" data-t="Общие фото 2015 года будут здесь"></div></div></div>
+<div class="band pale"><div class="in"><h2>2018 год</h2><div class="alb team" data-a="team-2018" data-t="Общие фото 2018 года будут здесь"></div></div></div>
+<div class="band"><div class="in"><h2>2019 год</h2><div class="alb team" data-a="team-2019" data-t="Общие фото 2019 года будут здесь"></div></div></div>
+<div class="band pale"><div class="in"><h2>2020 год</h2><div class="alb team" data-a="team-2020" data-t="Общие фото 2020 года будут здесь"></div></div></div>
+<div class="band"><div class="in"><h2>2022 год</h2><div class="alb team" data-a="team-2022" data-t="Общие фото 2022 года будут здесь"></div></div></div>
+<div class="band pale"><div class="in"><h2>2023 год</h2><div class="alb team" data-a="team-2023" data-t="Общие фото 2023 года будут здесь"></div></div></div>
+<div class="band"><div class="in"><h2>2024 год</h2><div class="alb team" data-a="team-2024" data-t="Общие фото 2024 года будут здесь"></div></div></div>
+<div class="band pale"><div class="in"><h2>2025 год</h2><div class="alb team" data-a="team-2025" data-t="Общие фото 2025 года будут здесь"></div></div></div>
+<div class="band"><div class="in"><h2>2026 год</h2><div class="alb team" data-a="team-2026" data-t="Общие фото 2026 года будут здесь"></div></div></div>
+<div class="band pale"><div class="in"><h2>2027 год</h2><div class="alb team" data-a="team-2027" data-t="Общие фото 2027 года будут здесь"></div></div></div>
 </section>
 <section class="view" id="v-photo-history">
 <div class="band blue"><div class="in"><h1>Фотоистория</h1><p>Снимки разных лет: от архивных до самых свежих.</p><div class="sub"><a href="#photos-1990">1990</a><a href="#photos-1997">1997</a><a href="#photos-2005">2005</a><a href="#photos-2008">2008</a><a href="#photos-2010">2010</a><a href="#photos-2020">2020</a><a href="#photos-2026">2026</a><a href="#photos-archive">Без даты</a><a href="#photos-2027">2027</a></div></div></div>
@@ -385,10 +388,15 @@ dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dial
 <svg id="roll" viewBox="-21 -21 42 42" aria-hidden="true"><use href="#ball"/></svg>
 <dialog id="big" aria-label="Фотография"><button id="shut" aria-label="Закрыть">×</button><img id="bigi" alt=""><p id="bigc"></p></dialog>
 <script>{
-// Новое фото: положите файл в папку img и добавьте строку. a — альбом: team-ГОД (2018–2027, кроме 2021); фотоистория: 1990, 1997, 2005, 2008, 2010, 2020, 2026, 2027, archive (без даты)
+// Новое фото: положите файл в папку img и добавьте строку. a — альбом: team-ГОД (2010, 2013, 2015, 2018–2020, 2022–2027); фотоистория: 1990, 1997, 2005, 2008, 2010, 2020, 2026, 2027, archive (без даты)
 const PHOTOS=[
+ {a:'team-2010',src:'img/team-2010-07-25.jpg',cap:'25 июля 2010 года. 80-летие Сергея Дмитриевича Капрова. Фото Фёдора Кислякова'},
+ {a:'team-2010',src:'img/team-2010-12-26.jpg',cap:'26 декабря 2010 года'},
+ {a:'team-2013',src:'img/team-2013.jpg',cap:'29 декабря 2013 года'},
+ {a:'team-2015',src:'img/team-2015.jpg',cap:'26 декабря 2015 года'},
  {a:'team-2018',src:'img/team-2018.jpg',cap:'30 декабря 2018 года'},
- {a:'team-2019',src:'img/team-2019.jpg',cap:'Команда, 2019 год'},
+ {a:'team-2019',src:'img/team-2019-08-31.jpg',cap:'31 августа 2019 года'},
+ {a:'team-2019',src:'img/team-2019.jpg',cap:'28 декабря 2019 года'},
  {a:'team-2020',src:'img/team-2020.jpg',cap:'26 декабря 2020 года'},
  {a:'team-2022',src:'img/team-2022.jpg',cap:'24 декабря 2022 года'},
  {a:'team-2023',src:'img/team-2023.jpg',cap:'Команда, 2023 год'},
