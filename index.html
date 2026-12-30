@@ -145,7 +145,8 @@ dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dial
 <div class="band"><div class="in"><h2>2024 год</h2><div class="alb team" data-a="team-2024" data-t="Общие фото 2024 года будут здесь"></div></div></div>
 <div class="band pale"><div class="in"><h2>2025 год</h2><div class="alb team" data-a="team-2025" data-t="Общие фото 2025 года будут здесь"></div></div></div>
 <div class="band"><div class="in"><h2>2026 год</h2><div class="alb team" data-a="team-2026" data-t="Общие фото 2026 года будут здесь"></div></div></div>
-<div class="band pale"><div class="in"><h2>2027 год</h2><div class="alb team" data-a="team-2027" data-t="Общие фото 2027 года будут здесь"></div></div></div>
+<div class="band pale" id="team-nodate"><div class="in"><h2>Без даты</h2><div class="alb team" data-a="team-archive"></div></div></div>
+<div class="band"><div class="in"><h2>2027 год</h2><div class="alb team" data-a="team-2027" data-t="Общие фото 2027 года будут здесь"></div></div></div>
 </section>
 <section class="view" id="v-photo-history">
 <div class="band blue"><div class="in"><h1>Фотоистория</h1><p>Снимки разных лет: от архивных до самых свежих.</p><div class="sub"><a href="#photos-1990">1990</a><a href="#photos-1997">1997</a><a href="#photos-2005">2005</a><a href="#photos-2008">2008</a><a href="#photos-2010">2010</a><a href="#photos-2020">2020</a><a href="#photos-2026">2026</a><a href="#photos-archive">Без даты</a><a href="#photos-2027">2027</a></div></div></div>
@@ -388,7 +389,7 @@ dialog{border:0;padding:0;background:var(--night);color:#fff;max-width:94vw}dial
 <svg id="roll" viewBox="-21 -21 42 42" aria-hidden="true"><use href="#ball"/></svg>
 <dialog id="big" aria-label="Фотография"><button id="shut" aria-label="Закрыть">×</button><img id="bigi" alt=""><p id="bigc"></p></dialog>
 <script>{
-// Новое фото: положите файл в папку img и добавьте строку. a — альбом: team-ГОД (2010, 2013, 2015, 2018–2020, 2022–2027); фотоистория: 1990, 1997, 2005, 2008, 2010, 2020, 2026, 2027, archive (без даты)
+// Новое фото: положите файл в папку img и добавьте строку. a — альбом: team-ГОД (2010, 2013, 2015, 2018–2020, 2022–2027), team-archive (без даты); фотоистория: 1990, 1997, 2005, 2008, 2010, 2020, 2026, 2027, archive (без даты)
 const PHOTOS=[
  {a:'team-2010',src:'img/team-2010-07-25.jpg',cap:'25 июля 2010 года. 80-летие Сергея Дмитриевича Капрова. Фото Фёдора Кислякова'},
  {a:'team-2010',src:'img/team-2010-12-26.jpg',cap:'26 декабря 2010 года'},
@@ -404,6 +405,14 @@ const PHOTOS=[
  {a:'team-2025',src:'img/team-2025.jpg',cap:'27 декабря 2025 года'},
  {a:'team-2025',src:'img/team-2025-2.jpg',cap:'Команда, 2025 год'},
  {a:'team-2026',src:'img/team-2026.jpg',cap:'26 декабря 2026 года'},
+ {a:'team-archive',src:'img/team-nodate-1.jpg',cap:'Зимой на поле'},
+ {a:'team-archive',src:'img/team-nodate-2.jpg',cap:'На стадионе'},
+ {a:'team-archive',src:'img/team-nodate-3.jpg',cap:'ФК «Поляна», г. Пушкин'},
+ {a:'team-archive',src:'img/team-nodate-4.jpg',cap:'Зимнее фото на скамейках'},
+ {a:'team-archive',src:'img/team-nodate-5.jpg',cap:'С кубками после игры'},
+ {a:'team-archive',src:'img/team-nodate-6.jpg',cap:'Награждение после матча'},
+ {a:'team-archive',src:'img/team-nodate-7.jpg',cap:'У ворот'},
+ {a:'team-archive',src:'img/team-nodate-8.jpg',cap:'Зимой с кубком'},
  {a:'1990',src:'img/1990.jpg',cap:'1990 год. Мужская команда из Пушкина под названием ФК "Энергия", выступающая на чемпионате Санкт-Петербурга по футболу.'},
  {a:'1997',src:'img/1997-01-12.jpg',cap:'12 января 1997 года'},
  {a:'2005',src:'img/2005-07.jpg',cap:'Июль 2005 года'},
